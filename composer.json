@@ -28,7 +28,7 @@
         "php": "^8.3",
         "illuminate/support": "^12.0 || ^13.0 || dev-master"
     },
-    "minimum-stability": "dev",
+    "minimum-stability": "stable",
     "prefer-stable": true,
     "autoload": {
         "psr-4": {
@@ -36,20 +36,7 @@
         }
     },
     "config": {
-        "policy": {
-            "cooldown": {
-                "period": "3 days",
-                "ignore": {
-                    "laravel-lang/*": "We trust the code in our own packages"
-                }
-            }
-        },
         "preferred-install": "dist",
         "sort-packages": true
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-main": "20.999"
-        }
     }
 }

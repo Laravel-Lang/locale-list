@@ -28,7 +28,7 @@
         "php": "^8.3",
         "illuminate/support": "^12.0 || ^13.0 || dev-master"
     },
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
     "prefer-stable": true,
     "autoload": {
         "psr-4": {
@@ -49,7 +49,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "20.0.x-dev"
+            "dev-main": "20.999"
         }
     }
 }
